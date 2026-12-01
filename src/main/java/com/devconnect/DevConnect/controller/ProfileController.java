@@ -1,5 +1,6 @@
 package com.devconnect.DevConnect.controller;
 
+import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RestController;
 
@@ -7,8 +8,8 @@ import org.springframework.web.bind.annotation.RestController;
 public class ProfileController {
 
     @PostMapping("/api/v1/developers")
-    public String Createdevelopers() {
-        return "Developers created";
+    public String Createdevelopers(@PathVariable String DeveloperName) {
+        return DeveloperName;
     }
 
 }
