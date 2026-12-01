@@ -10,6 +10,7 @@ public class Developer {
     private String name;
     private String email;
     private String bio;
+    private String city ;
     private List<String> skills;
     private String linkedINUrl;
     private String githubURL;
@@ -113,4 +114,11 @@ public class Developer {
         return createdAt;
     }
 
+    public String getCity() {
+        return city;
+    }
+
+    public void setCity(String city) {
+        this.city = city;
+    }
 }
